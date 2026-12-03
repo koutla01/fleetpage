@@ -508,7 +508,7 @@ data = {
 			"Drivetrain": "AWD",
 			"Doors": "4",
 			"Passengers": "4-5",
-			"Final Order Date": "07/24/2026",
+			"Final Order Date": "",
 			"Pdf": "chevy_5-0.pdf"
 		},
 		{
@@ -517,7 +517,7 @@ data = {
 			"Drivetrain": "FWD",
 			"Doors": "4",
 			"Passengers": "4-5",
-			"Final Order Date": "09/25/2026",
+			"Final Order Date": "",
 			"Pdf": "chevy_5-0A.pdf"
 		},
 		{
